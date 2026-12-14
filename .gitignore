@@ -5,3 +5,4 @@ __pycache__/
 *.csv
 # standalone Colab demo with its own training code; not used by the app
 gradio_app.py
+run.bat
