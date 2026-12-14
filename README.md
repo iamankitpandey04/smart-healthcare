@@ -30,7 +30,7 @@ Python 3.11.
 python -m venv .venv
 .venv\Scripts\activate          # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
-python download_data.py         # fetches the three datasets from Kaggle
+python download_data.py         # fetches the datasets; prints what to download by hand
 python model_trainer.py         # trains and saves the models (about 2 minutes)
 streamlit run streamlit_app.py
 ```
@@ -45,7 +45,8 @@ Tests: `pytest`
 | Heart Disease (1,025 rows, 302 after removing duplicates) | [johnsmith88/heart-disease-dataset](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset) |
 | Stroke Prediction | [fedesoriano/stroke-prediction-dataset](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset) |
 
-The datasets are not included in this repository; check each page for its terms.
+The datasets are not included in this repository; check each page for its terms. Kaggle currently asks for a
+sign-in for the diabetes file, so download that one from its page and save it as `diabetes.csv`.
 
 ## Limitations
 
