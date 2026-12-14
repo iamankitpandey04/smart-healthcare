@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pkl
+*.csv
+# standalone Colab demo with its own training code; not used by the app
+gradio_app.py
